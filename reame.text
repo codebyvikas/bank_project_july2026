@@ -1,0 +1,41 @@
+# 🏦 Bank Automation System
+
+A desktop banking application built using Python, Tkinter, and SQLite to simulate real-world banking operations. This project demonstrates GUI development, database management, authentication, and transaction processing.
+
+## ✨ Features
+- 🔐 Secure Login with Captcha
+- 👨‍💼 Admin Dashboard
+- 👤 Account Creation & Management
+- ✏️ Edit Account Details
+- 👁️ View Account Details
+- 💰 Deposit Money
+- 💸 Withdraw Money
+- 🔄 Fund Transfer
+- 📜 Transaction History
+- 📧 Email Notifications
+- 🖼️ Profile Picture Support
+- 📅 Live Date & Time
+- 🔒 Password Management
+
+## 🛠️ Technologies Used
+- Python
+- Tkinter
+- SQLite
+- Pillow (PIL)
+- SMTP (Email Service)
+
+## 🚀 Skills Demonstrated
+- GUI Development with Tkinter
+- Database Management using SQLite
+- CRUD Operations
+- User Authentication
+- Transaction Processing
+- Email Integration
+- File Handling
+- Python Programming
+
+## 📷 Project Screenshots
+_Add screenshots of the Login Screen, Admin Dashboard, and Customer Dashboard here._
+
+## 👨‍💻 Developed By
+**Vikas Gupta**
